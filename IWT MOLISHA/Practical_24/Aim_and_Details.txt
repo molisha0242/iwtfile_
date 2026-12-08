@@ -1,0 +1,8 @@
+Practical Number: 24
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Relevant details:
+- Main practical file: Practical_24.html
+- Relevant technologies/features: HTML5, CSS, Forms, Bootstrap, JavaScript
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

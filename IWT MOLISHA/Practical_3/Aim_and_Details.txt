@@ -1,0 +1,8 @@
+Practical Number: 3
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Relevant details:
+- Main practical file: Practical_3.html
+- Relevant technologies/features: HTML5
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

@@ -1,0 +1,8 @@
+Practical Number: 17
+Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Relevant details:
+- Main practical file: Practical_17.html
+- Relevant technologies/features: HTML5, CSS, Flexbox
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

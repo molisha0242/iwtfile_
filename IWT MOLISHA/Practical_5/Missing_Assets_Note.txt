@@ -1,0 +1,6 @@
+The following local resources are referenced in the supplied practical HTML but were not present in the uploaded ZIP:
+- 5image.jpg
+- audio5.mp3
+- video5.mp4
+
+The HTML has been preserved; add these resource files if available to display them locally.

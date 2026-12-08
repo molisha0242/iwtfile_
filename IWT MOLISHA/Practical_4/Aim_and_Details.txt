@@ -1,0 +1,8 @@
+Practical Number: 4
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links
+
+Relevant details:
+- Main practical file: Practical_4.html
+- Relevant technologies/features: HTML5, CSS, Bootstrap
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

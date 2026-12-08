@@ -1,0 +1,8 @@
+Practical Number: 18
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Relevant details:
+- Main practical file: Practical_18.html
+- Relevant technologies/features: HTML5, CSS, Bootstrap
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

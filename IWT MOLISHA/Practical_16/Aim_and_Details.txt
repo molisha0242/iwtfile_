@@ -1,0 +1,8 @@
+Practical Number: 16
+Aim: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo- elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Relevant details:
+- Main practical file: Practical_16.html
+- Relevant technologies/features: HTML5, CSS
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

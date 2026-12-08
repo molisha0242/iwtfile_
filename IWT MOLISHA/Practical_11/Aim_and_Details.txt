@@ -1,0 +1,9 @@
+Practical Number: 11
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Relevant details:
+- Main practical file: Practical_11.html
+- Relevant technologies/features: HTML5, CSS
+- The external stylesheet Practical_11.css is kept alongside the HTML file.
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

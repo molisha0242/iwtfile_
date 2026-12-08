@@ -1,0 +1,8 @@
+Practical Number: 5
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Relevant details:
+- Main practical file: Practical_5.html
+- Relevant technologies/features: HTML5, Images, Audio/video
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

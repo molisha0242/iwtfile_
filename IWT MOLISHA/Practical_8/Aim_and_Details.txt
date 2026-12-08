@@ -1,0 +1,8 @@
+Practical Number: 8
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices
+
+Relevant details:
+- Main practical file: Practical_8.html
+- Relevant technologies/features: HTML5, CSS, Bootstrap
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

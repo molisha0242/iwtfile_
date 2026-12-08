@@ -1,0 +1,8 @@
+Practical Number: 14
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Relevant details:
+- Main practical file: Practical_14.html
+- Relevant technologies/features: HTML5, CSS, Flexbox
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

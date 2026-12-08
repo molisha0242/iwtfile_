@@ -1,0 +1,8 @@
+Practical Number: 13
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Relevant details:
+- Main practical file: Practical_13.html
+- Relevant technologies/features: HTML5, CSS
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

@@ -1,0 +1,8 @@
+Practical Number: 6
+Aim: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Relevant details:
+- Main practical file: Practical_6.html
+- Relevant technologies/features: HTML5, CSS, Forms
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

@@ -1,0 +1,8 @@
+Practical Number: 15
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Relevant details:
+- Main practical file: Practical_15.html
+- Relevant technologies/features: HTML5, CSS, Media queries
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

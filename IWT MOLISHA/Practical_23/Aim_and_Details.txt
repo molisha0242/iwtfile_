@@ -1,0 +1,8 @@
+Practical Number: 23
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Relevant details:
+- Main practical file: Practical_23.html
+- Relevant technologies/features: HTML5, CSS
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

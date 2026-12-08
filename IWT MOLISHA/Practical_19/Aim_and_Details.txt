@@ -1,0 +1,8 @@
+Practical Number: 19
+Aim: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Relevant details:
+- Main practical file: Practical_19.html
+- Relevant technologies/features: HTML5, CSS, Forms, Bootstrap
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

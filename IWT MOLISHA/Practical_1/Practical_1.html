@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 1 - Client Server Architecture</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; background: #f3f6fa; color: #243247; }
+    header { background: #17365d; color: white; padding: 28px 8%; }
+    main { max-width: 950px; margin: 28px auto; padding: 0 18px; }
+    section { background: white; padding: 22px; margin: 18px 0; border-radius: 10px; }
+    h2 { color: #17365d; }
+    .flow { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
+    .node { background: #e6effb; border: 1px solid #9bb8dc; border-radius: 8px; padding: 14px; text-align: center; min-width: 150px; }
+    .arrow { font-weight: bold; color: #17365d; }
+    code { background: #eef1f5; padding: 2px 5px; border-radius: 4px; }
+    footer { text-align: center; padding: 18px; color: #53657a; }
+    @media (max-width: 600px) { header { padding: 22px 18px; } .flow { flex-direction: column; } .arrow { transform: rotate(90deg); } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Client–Server Architecture</h1>
+    <p>Practical 1 | Introduction to Web Technologies</p>
+  </header>
+  <main>
+    <section>
+      <h2>What is Client–Server Architecture?</h2>
+      <p>Client–server architecture is a network model in which a client, such as a web browser, requests resources and a server processes the request and returns a response.</p>
+    </section>
+    <section>
+      <h2>How a Web Request Works</h2>
+      <div class="flow">
+        <div class="node"><strong>Client</strong><br>Web browser</div><div class="arrow">→ HTTP request →</div>
+        <div class="node"><strong>Server</strong><br>Processes request</div><div class="arrow">→ HTTP response →</div>
+        <div class="node"><strong>Client</strong><br>Displays webpage</div>
+      </div>
+      <ol>
+        <li>The user enters a URL in the browser.</li>
+        <li>DNS resolves the domain name to an IP address.</li>
+        <li>The browser sends an HTTP request to the server.</li>
+        <li>The server returns an HTTP response with a status code, headers, and content.</li>
+        <li>The browser loads resources such as HTML, CSS, JavaScript, and images.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>HTTP Request and Response</h2>
+      <p>A request commonly contains a method such as <code>GET</code> or <code>POST</code>, a URL, headers, and sometimes a body.</p>
+      <p>A response contains a status code such as <code>200 OK</code> or <code>404 Not Found</code>, response headers, and the returned content.</p>
+    </section>
+    <section>
+      <h2>Observation using Browser Developer Tools</h2>
+      <ol>
+        <li>Open a webpage in a browser and press <code>F12</code>.</li>
+        <li>Select the <strong>Network</strong> tab and reload the page.</li>
+        <li>Select a request to inspect its method, status, request headers, response headers, and timing.</li>
+      </ol>
+      <p><strong>Observation:</strong> The Network panel displays browser requests and their server responses, allowing the user to inspect status codes and resource loading.</p>
+    </section>
+  </main>
+  <footer>Introduction to Web Technologies</footer>
+</body>
+</html>

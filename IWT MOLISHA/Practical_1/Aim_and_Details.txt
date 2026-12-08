@@ -1,0 +1,8 @@
+Practical Number: 1
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Relevant details:
+- Main practical file: Practical_1.html
+- Concepts: client, server, DNS, HTTP request/response, status codes, and browser Developer Tools (Network tab).
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

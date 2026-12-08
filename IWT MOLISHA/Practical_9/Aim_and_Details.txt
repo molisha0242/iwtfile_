@@ -1,0 +1,8 @@
+Practical Number: 9
+Aim: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Relevant details:
+- Main practical file: Practical_9.html
+- Relevant technologies/features: HTML5, CSS, Forms, Flexbox, Media queries
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

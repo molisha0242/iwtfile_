@@ -1,0 +1,8 @@
+Practical Number: 2
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Relevant details:
+- Main practical file: Practical_2.html
+- Relevant technologies/features: HTML5
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.

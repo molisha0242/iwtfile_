@@ -1,0 +1,8 @@
+Practical Number: 7
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Relevant details:
+- Main practical file: Practical_7.html
+- Relevant technologies/features: HTML5, CSS, Forms
+
+Note: This file records the experiment aim and the relevant files/concepts included in this folder.
